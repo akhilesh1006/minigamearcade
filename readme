@@ -1,0 +1,181 @@
+# 🎮 Nova Mini Game Arcade
+
+Nova Mini Game Arcade is a C++ console application that combines two classic games into one interactive program:
+
+- ❌ Tic Tac Toe
+- 🐍 Snake
+
+The project is built using Object-Oriented Programming (OOP) concepts and the Windows Console API to provide colorful graphics, keyboard controls, and a smooth gaming experience.
+
+---
+
+## ✨ Features
+
+### Tic Tac Toe
+- Player vs Player mode
+- Player vs Computer (AI) mode
+- Smart AI that:
+  - Tries to win
+  - Blocks opponent moves
+  - Takes the center first
+  - Chooses corners strategically
+- Scoreboard
+- Input validation
+- Play Again option
+
+### Snake
+- Smooth keyboard controls
+- WASD and Arrow Key support
+- Random food generation
+- Increasing speed as score increases
+- High score tracking
+- Snake growth after eating food
+- Collision detection
+- Play Again option
+
+### General
+- Interactive main menu
+- Colored console interface
+- Object-Oriented Design
+- Windows Console API
+- Easy to understand code structure
+
+---
+
+## 🛠 Technologies Used
+
+- C++
+- Object-Oriented Programming (OOP)
+- Windows Console API
+- Standard Template Library (STL)
+
+---
+
+## 📁 Project Structure
+
+```
+Nova Mini Game Arcade
+│
+├── Console Class
+│   ├── Screen Handling
+│   ├── Cursor Control
+│   ├── Text Colors
+│   └── Utility Functions
+│
+├── TicTacToe Class
+│   ├── Board Management
+│   ├── AI Logic
+│   ├── Game Loop
+│   └── Score Tracking
+│
+├── SnakeGame Class
+│   ├── Snake Movement
+│   ├── Food Generation
+│   ├── Collision Detection
+│   ├── Score System
+│   └── Game Loop
+│
+└── Main Menu
+```
+
+---
+
+## 🎮 Controls
+
+### Tic Tac Toe
+
+Enter:
+- Row (1-3)
+- Column (1-3)
+
+### Snake
+
+| Key | Action |
+|------|--------|
+| W | Move Up |
+| A | Move Left |
+| S | Move Down |
+| D | Move Right |
+| ↑ ↓ ← → | Arrow Controls |
+| Q | Quit Game |
+
+---
+
+## 🚀 How to Run
+
+### Requirements
+
+- Windows OS
+- C++ Compiler (MinGW / MSVC)
+- Code::Blocks, Visual Studio or VS Code
+
+### Compile
+
+```bash
+g++ main.cpp -o NovaArcade
+```
+
+### Run
+
+```bash
+NovaArcade.exe
+```
+
+---
+
+## 📚 Concepts Used
+
+- Classes & Objects
+- Encapsulation
+- Arrays
+- Vectors
+- Loops
+- Functions
+- Conditional Statements
+- Input Validation
+- Random Number Generation
+- Console Graphics
+- Keyboard Event Handling
+
+---
+
+## 📸 Preview
+
+```
+==============================
+      NOVA MINI GAME ARCADE
+==============================
+
+[1] Tic Tac Toe
+
+[2] Snake
+
+[3] Exit
+```
+
+---
+
+## 🎯 Future Improvements
+
+- Connect Four
+- Minesweeper
+- Tetris
+- Difficulty Levels
+- Sound Effects
+- Better AI using Minimax
+- Save High Scores to File
+- Cross-platform Support
+
+---
+
+## 👨‍💻 Author
+
+**Akhilesh Gawade**
+
+Diploma Computer Engineering Student
+
+---
+
+## 📄 License
+
+This project is open source and available under the MIT License.
